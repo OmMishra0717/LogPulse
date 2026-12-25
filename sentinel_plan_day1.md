@@ -223,6 +223,6 @@ This is the Day 1 "early warning signals with evidence" deliverable, and the see
 - [ ] `sentinel_summary.json` numbers posted for the checkpoint
 - [ ] H4, H6, H7 delivered
 
-## Looking ahead to Day 2 (`person2_plan_day2.md`)
+## Looking ahead to Day 2 (`sentinel_plan_day2.md`)
 
 Oracle prediction: `patterns.mine_failure_patterns` (ordered template sequences before incidents = "Failure DNA"), `patterns.match_patterns`, `forecast.fit_ttf_model` + `predict_ttf` with conformal intervals, `prediction.predict_failures` returning `Prediction` objects. Your early warnings and n-gram model feed straight into this.

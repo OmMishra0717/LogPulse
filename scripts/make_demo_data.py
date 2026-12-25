@@ -1,6 +1,6 @@
 """Build demo fixtures for the web UI (Person 1).
 
-    python scripts/p1_make_demo_data.py [--source sample]
+    python scripts/make_demo_data.py [--source sample]
 
 Writes web/public/demo/{source}/{dataset}/*.json (+ report.md).
 

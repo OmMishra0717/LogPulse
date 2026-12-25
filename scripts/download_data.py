@@ -4,8 +4,8 @@ Fetches the Loghub 2k samples and the full BGL and OpenStack archives into
 data/raw/{bgl,openstack}/ and extracts them. data/ is gitignored, so every
 teammate runs this once:
 
-    python scripts/p1_download_data.py              # samples + full datasets
-    python scripts/p1_download_data.py --samples    # 2k samples only (fast)
+    python scripts/download_data.py              # samples + full datasets
+    python scripts/download_data.py --samples    # 2k samples only (fast)
 
 Sources: https://github.com/logpai/loghub (samples) and Zenodo record 8196385 (full).
 """

@@ -312,6 +312,6 @@ Conflicts should not happen if folder ownership was respected. If one does, fix 
 - [ ] Dashboard with 5 tabs for the checkpoint
 - [ ] `integration` branch merged, smoke tests pass for both datasets
 
-## Looking ahead to Day 2 (`person4_plan_day2.md`)
+## Looking ahead to Day 2 (`advisor_api_plan_day2.md`)
 
 `qa.answer_question` + Q&A graph (plan → gather via tools → cited answer), `recommend.recommend_actions` (grounded in incidents/predictions, sanitized), replay dashboard (weather-style risk tiles, timeline slider, correlation graph, chat), Docker (`docker compose up`), final integration and pitch.

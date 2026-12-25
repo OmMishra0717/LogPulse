@@ -1,7 +1,7 @@
 """Record and verify the demo's Gemini answers (Person 4).
 
-    python scripts/p4_check_recorded.py --record    # ask the demo questions live (needs GEMINI_API_KEY), then verify
-    python scripts/p4_check_recorded.py             # verify only: every demo question must replay from the cache
+    python scripts/check_recorded.py --record    # ask the demo questions live (needs GEMINI_API_KEY), then verify
+    python scripts/check_recorded.py             # verify only: every demo question must replay from the cache
 
 A recorded answer is keyed by a hash of the exact prompt (the question text plus the facts read from outputs/) and
 GEMINI_MODEL. Re-running the pipeline, changing a prompt or a contract, or switching model all change the hash, and
@@ -84,7 +84,7 @@ def main(argv: list[str] | None = None) -> int:
     files = len(list(cache.glob("*.json"))) if cache.is_dir() else 0
     if misses:
         print(f"{misses} question(s) would fall back to deterministic text ({files} cached replies). "
-              "Re-record after the outputs are final: python scripts/p4_check_recorded.py --record")
+              "Re-record after the outputs are final: python scripts/check_recorded.py --record")
         return 1
     print(f"All demo questions replay from the cache ({files} cached replies). "
           "Set LOGPULSE_LLM_MODE=recorded for the demo.")

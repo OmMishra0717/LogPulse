@@ -13,7 +13,7 @@ metrics: BGL_2k spreads 2,000 lines over 213 days, OpenStack_2k has none of the 
   have incidents). ``event_id`` / ``line_no`` are the same as in the full build.
 * OpenStack: ``openstack_abnormal.log`` (18k lines, ~2 h, all 4 labelled failed VMs).
 
-Both need the full raw files: ``python scripts/p1_download_data.py``.
+Both need the full raw files: ``python scripts/download_data.py``.
 """
 from __future__ import annotations
 
@@ -45,7 +45,7 @@ OUTPUT_FILES = ("events.parquet", "templates.parquet", "metrics.parquet", "incid
 
 def _require(path):
     if not path.exists():
-        raise FileNotFoundError(f"{path} not found. Download the raw data: python scripts/p1_download_data.py")
+        raise FileNotFoundError(f"{path} not found. Download the raw data: python scripts/download_data.py")
     return path
 
 

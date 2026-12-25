@@ -20,7 +20,7 @@
 > | `views/predictions.py`, `recommendations.py` | `web/src/pages/Predictions.tsx`, `Recommendations.tsx` | Forecast cards, Failure DNA chain, TTF ranges; action cards |
 > | `views/replay.py` | `web/src/pages/Replay.tsx` | Time-travel player, "predicted N minutes early" banner |
 > | `views/ask.py`, `report.py` | `web/src/pages/Ask.tsx`, `Report.tsx` | NL chat; scorecard tiles + markdown report + download |
-> | — | `scripts/p1_make_demo_data.py` → `web/public/demo/{source}/{dataset}/*.json` | Demo fixtures: Day 1 files are real, Day 2 files illustrative (labelled in the UI) until P2–P4 land |
+> | — | `scripts/make_demo_data.py` → `web/public/demo/{source}/{dataset}/*.json` | Demo fixtures: Day 1 files are real, Day 2 files illustrative (labelled in the UI) until P2–P4 land |
 >
 > **Run locally:** `cd web && npm install && npm run dev` (http://localhost:5173), with `uvicorn logpulse.api.server:app --port 8000`
 > running for Live mode (Vite proxies `/api` → :8000; override with `LOGPULSE_API_URL`). Production: `npm run build` → `web/dist/`.
@@ -30,7 +30,7 @@
 > - Routes the web app calls that Day 1 lacks: `GET /api/{dataset}/{health|failure_patterns|evidence_graphs|replay|scorecard|demo_scenario|backtest_predictions}?source=`, `GET /api/{dataset}/report?source=` (text/markdown), `POST /api/{dataset}/replay` `{source, incident_id}`. Return 404 when a file does not exist yet; the UI shows a waiting state.
 > - `POST /api/{dataset}/ask` should return `AdvisorAnswer` at D6 (the UI also handles the Day 1 `{agents, reason}` routing reply).
 
-Read first: [person4_plan_day2.md](person4_plan_day2.md) **Phase 1 (Day 2 shared contracts)** and **Phase 2 (API routes)**; [architecture.md](architecture.md) §9.
+Read first: [advisor_api_plan_day2.md](advisor_api_plan_day2.md) **Phase 1 (Day 2 shared contracts)** and **Phase 2 (API routes)**; [architecture.md](architecture.md) §9.
 
 ---
 

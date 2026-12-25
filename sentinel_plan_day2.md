@@ -4,7 +4,7 @@
 **Same role as Day 1:** you found the anomalies and early warnings; now you turn them into **predictions**: which component will fail, how likely, and in how many minutes (with a guaranteed range).
 **Milestone:** M3 (predict potential incidents or service failures). **Stretch:** trend forecasting (time to failure), service health and risk.
 
-Read first: [architecture.md](architecture.md) §8.4, [person4_plan_day2.md](person4_plan_day2.md) **Phase 1 (Day 2 shared contracts)**.
+Read first: [architecture.md](architecture.md) §8.4, [advisor_api_plan_day2.md](advisor_api_plan_day2.md) **Phase 1 (Day 2 shared contracts)**.
 
 ---
 
@@ -47,7 +47,7 @@ Read first: [architecture.md](architecture.md) §8.4, [person4_plan_day2.md](per
 
 1. `git fetch origin && git checkout person2 && git merge origin/integration_branch`. After D0 (0:45): merge again.
 2. Read your Day 1 `early_warning.py` (it already measures "signal X precedes incidents") and `sequence_model.py`: Failure DNA reuses both ideas.
-3. In `notebooks/p2_failure_dna.ipynb` on `bgl/sample`: list train-period incidents (`store.load_incidents`, `start_ts < train_end`) and print the template sequence on the incident's component in the `LOOKBACK_MINUTES["bgl"]` (60 min) before each start. Note how often the same 2–3 templates repeat.
+3. In `notebooks/failure_dna.ipynb` on `bgl/sample`: list train-period incidents (`store.load_incidents`, `start_ts < train_end`) and print the template sequence on the incident's component in the `LOOKBACK_MINUTES["bgl"]` (60 min) before each start. Note how often the same 2–3 templates repeat.
 
 Done when: you know how many train incidents exist on sample and full, and roughly what precursor sequences look like.
 

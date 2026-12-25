@@ -1,4 +1,4 @@
-// Mirrors logpulse/contracts.py (Day 1 models + Day 2 D0 additions from person4_plan_day2.md).
+// Mirrors logpulse/contracts.py (Day 1 models + Day 2 D0 additions from advisor_api_plan_day2.md).
 // Keep field names identical: the API returns these models as JSON.
 
 export type Dataset = "bgl" | "openstack";
@@ -299,7 +299,7 @@ export interface RunSummary {
   route_decisions: number;
 }
 
-/** List artifacts served by GET /api/{dataset}/{artifact} (person4_plan_day2.md Phase 2). */
+/** List artifacts served by GET /api/{dataset}/{artifact} (advisor_api_plan_day2.md Phase 2). */
 export interface ListArtifacts {
   anomalies: Anomaly[];
   early_warnings: EarlyWarning[];

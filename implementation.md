@@ -2,7 +2,7 @@
 
 Read [architecture.md](architecture.md) first. It fixes every shared name, file and data shape. This document covers **what** gets built, **who** builds it, **when**, and **how to read the two datasets**.
 
-Per-person Day 1 plans: [person1_plan_day1.md](person1_plan_day1.md) · [person2_plan_day1.md](person2_plan_day1.md) · [person3_plan_day1.md](person3_plan_day1.md) · [person4_plan_day1.md](person4_plan_day1.md)
+Per-person Day 1 plans: [data_plan_day1.md](data_plan_day1.md) · [sentinel_plan_day1.md](sentinel_plan_day1.md) · [skeptic_oracle_plan_day1.md](skeptic_oracle_plan_day1.md) · [advisor_api_plan_day1.md](advisor_api_plan_day1.md)
 
 ---
 

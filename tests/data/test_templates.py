@@ -121,7 +121,7 @@ SAMPLES = [
 def test_grouping_accuracy_vs_loghub(dataset, path, min_ga):
     ref_path = path.with_name(path.name + "_structured.csv")
     if not ref_path.exists():
-        pytest.skip("run scripts/p1_download_data.py --samples first")
+        pytest.skip("run scripts/download_data.py --samples first")
     df = parse_bgl_file(path) if dataset == "bgl" else parse_openstack_files([path])
     events, table = assign_templates(df, dataset)
     events = events.sort_values("line_no")

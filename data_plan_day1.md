@@ -38,7 +38,7 @@ Steps:
 1. Create `data/raw/bgl/` and `data/raw/openstack/` (gitignored).
 2. Download the 2k samples from Loghub (`BGL/BGL_2k.log`, `OpenStack/OpenStack_2k.log` and their `_structured.csv`, `_templates.csv`) and start the full downloads in the background (see implementation.md §4.1).
 3. Unzip: `BGL.log`; OpenStack archive → confirm the file names (`openstack_normal1.log`, `openstack_normal2.log`, `openstack_abnormal.log`, `anomaly_labels.txt`). **Post the real names in team chat** if they differ.
-4. In `notebooks/p1_explore.ipynb`:
+4. In `notebooks/explore.ipynb`:
    - BGL: count labels (`-` vs tags), facilities, levels, racks (`R00`…), lines with `NULL`/`UNKNOWN_LOCATION`.
    - OpenStack: count lines per service file, levels, loggers; extract `req-…` and `[instance: …]`.
    - **OpenStack link check:** pick 3 labelled instance ids from `anomaly_labels.txt`; for each, list the services where the instance id or its request ids appear. If ≥2 services share ids → linking works. Post the result in team chat (P3 depends on it).
@@ -228,6 +228,6 @@ Then:
 - [ ] Tests in `tests/data/` pass
 - [ ] H1, H3, H7 delivered
 
-## Looking ahead to Day 2 (your `person1_plan_day2.md` will detail this)
+## Looking ahead to Day 2 (your `data_plan_day2.md` will detail this)
 
 `replay.iter_windows`, `evaluate.evaluate_predictions`, `evaluate.evaluate_trials`, `chaos.inject_precursor`, and picking the demo incident (a BGL incident in the test period with a visible precursor).

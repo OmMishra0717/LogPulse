@@ -123,7 +123,7 @@ FULL_DIR = RAW_DIR / "openstack"
 SAMPLE = FULL_DIR / "OpenStack_2k.log"
 
 
-@pytest.mark.skipif(not SAMPLE.exists(), reason="run scripts/p1_download_data.py --samples first")
+@pytest.mark.skipif(not SAMPLE.exists(), reason="run scripts/download_data.py --samples first")
 def test_loghub_sample_parses_completely():
     df = parse_openstack_files([SAMPLE])
     assert len(df) == 2000 and df.attrs["skipped_lines"] == 0

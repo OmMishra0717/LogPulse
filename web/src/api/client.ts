@@ -11,8 +11,8 @@ import { redactDeep, redactText } from "../lib/redact";
 
 /**
  * Two data modes:
- *  - "live": the FastAPI server (Person 4). Routes from person4_plan_day2.md Phase 2.
- *  - "demo": static fixtures in /public/demo/{source}/{dataset}/ built by scripts/p1_make_demo_data.py.
+ *  - "live": the FastAPI server (Person 4). Routes from advisor_api_plan_day2.md Phase 2.
+ *  - "demo": static fixtures in /public/demo/{source}/{dataset}/ built by scripts/make_demo_data.py.
  *            Day 1 files are real pipeline output; Day 2 files are illustrative until teammates deliver.
  */
 export type DataMode = "live" | "demo";

@@ -123,7 +123,7 @@ def test_parse_file_matches_line_parser(tmp_path: Path):
 SAMPLE = RAW_DIR / "bgl" / "BGL_2k.log"
 
 
-@pytest.mark.skipif(not SAMPLE.exists(), reason="run scripts/p1_download_data.py --samples first")
+@pytest.mark.skipif(not SAMPLE.exists(), reason="run scripts/download_data.py --samples first")
 def test_loghub_sample_parses_completely():
     df = parse_bgl_file(SAMPLE)
     assert len(df) == 2000 and df.attrs["skipped_lines"] == 0

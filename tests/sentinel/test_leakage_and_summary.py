@@ -12,7 +12,7 @@ from logpulse.agents.sentinel.agent import run_sentinel, sentinel_scan
 from logpulse.contracts import Anomaly, INCIDENT_COLUMNS, LEAKY_COLUMNS, TEMPLATE_COLUMNS
 from logpulse.data import store
 from logpulse.io import load_json, load_models, save_models
-from scripts.p2_summary import compute_sentinel_summary
+from scripts.summary import compute_sentinel_summary
 from tests.sentinel.fixtures import make_toy_events, make_toy_metrics
 
 

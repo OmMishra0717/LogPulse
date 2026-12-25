@@ -202,7 +202,7 @@ def trace_requests(events: pd.DataFrame, ids: list[str], id_column: str = "reque
     # method = "request_trace"; works with id_column="instance_id" too
 ```
 
-Use P1's Phase 1 link-check result. In `notebooks/p3_openstack_trace.ipynb`, run `trace_requests` on 5 labelled instances in the full OpenStack data and sketch the service graph. **If linking does not work**, say so in team chat today; Day 2 root cause then uses lagged correlation between BGL racks instead.
+Use P1's Phase 1 link-check result. In `notebooks/openstack_trace.ipynb`, run `trace_requests` on 5 labelled instances in the full OpenStack data and sketch the service graph. **If linking does not work**, say so in team chat today; Day 2 root cause then uses lagged correlation between BGL racks instead.
 
 Tests: `tests/oracle/test_p3_timeline.py`, `tests/oracle/test_p3_trace.py` on toy data.
 
@@ -220,6 +220,6 @@ Tests: `tests/oracle/test_p3_timeline.py`, `tests/oracle/test_p3_trace.py` on to
 - [ ] `build_timeline` + `trace_requests` prototypes; OpenStack linking verdict posted
 - [ ] H5, H7 delivered
 
-## Looking ahead to Day 2 (`person3_plan_day2.md`)
+## Looking ahead to Day 2 (`skeptic_oracle_plan_day2.md`)
 
 Oracle correlation: `group_into_incidents`, `build_correlation_graph` (lagged cross-correlation), `rank_root_causes` (earliest anomaly + PageRank on the reversed graph), `run_oracle` that also calls P2's `predict_failures`.

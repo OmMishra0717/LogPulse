@@ -22,7 +22,7 @@ response (IPs, tokens, request ids), so it is safe to be public.
 4. Make sure `outputs/sample/` is current (run the pipeline: `analyze`, `replay`, `scorecard`, `report`). If the
    Space will use recorded Gemini answers, record them now, after the outputs are final, and check them:
    ```powershell
-   .venv\Scripts\python scripts\p4_check_recorded.py --record     # needs GEMINI_API_KEY in .env
+   .venv\Scripts\python scripts\check_recorded.py --record     # needs GEMINI_API_KEY in .env
    ```
    Then build and upload the Space (replace `YOUR_HF_USER`):
    ```powershell

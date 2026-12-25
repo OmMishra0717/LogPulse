@@ -50,7 +50,7 @@ def group_into_incidents(
 ) -> list[CorrelatedIncident]:
     """Group confirmed anomalies across components into time-contiguous ``CorrelatedIncident``s.
 
-    Rules (person3_plan_day2.md Phase 2):
+    Rules (skeptic_oracle_plan_day2.md Phase 2):
     - Default ``gap_minutes`` comes from ``INCIDENT_GAP[dataset]`` (``bgl``: 10, ``openstack``: 5).
     - Sort by ``window_start``; start a new group when the next anomaly begins strictly more
       than ``gap_minutes`` after the current group's ``end``, OR when adding the anomaly would

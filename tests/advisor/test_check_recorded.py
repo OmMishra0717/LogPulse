@@ -6,7 +6,7 @@ ROOT = Path(__file__).resolve().parents[2]
 
 
 def load_script():
-    spec = importlib.util.spec_from_file_location("p4_check_recorded", ROOT / "scripts" / "p4_check_recorded.py")
+    spec = importlib.util.spec_from_file_location("check_recorded", ROOT / "scripts" / "check_recorded.py")
     module = importlib.util.module_from_spec(spec)
     spec.loader.exec_module(module)
     return module

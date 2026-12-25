@@ -6,7 +6,7 @@
 The Space gets: deploy/hf-space/{Dockerfile,README.md,requirements.txt}, pyproject.toml, logpulse/,
 data/processed/sample/ (processed parquet), outputs/sample/ (the agents' saved results) and outputs/llm_cache/
 (recorded Gemini answers, so LOGPULSE_LLM_MODE=recorded works on the Space). Run the pipeline (`logpulse analyze`,
-replay, scorecard, report) and `python scripts/p4_check_recorded.py --record` first so both are current. No .env
+replay, scorecard, report) and `python scripts/check_recorded.py --record` first so both are current. No .env
 or keys are copied: set GEMINI_API_KEY as a Space secret instead. The Space is read-only (LOGPULSE_READONLY=1).
 """
 from __future__ import annotations

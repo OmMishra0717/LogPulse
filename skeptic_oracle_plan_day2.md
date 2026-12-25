@@ -4,7 +4,7 @@
 **Same role as Day 1:** you judged single alerts; now you connect confirmed alerts into **incidents**, find **which component started it** and how the failure spread, and run the Oracle node that also calls Person 2's predictions.
 **Milestone:** M3 (correlation agent). **Stretch:** root-cause analysis with an evidence graph.
 
-Read first: [architecture.md](architecture.md) §8.4 and §9.1, [person4_plan_day2.md](person4_plan_day2.md) **Phase 1 (Day 2 shared contracts)**.
+Read first: [architecture.md](architecture.md) §8.4 and §9.1, [advisor_api_plan_day2.md](advisor_api_plan_day2.md) **Phase 1 (Day 2 shared contracts)**.
 
 ---
 
@@ -210,7 +210,7 @@ def explain_root_cause_with_llm(incident: CorrelatedIncident, root: RootCause) -
 ```
 
 - `complete_json(prompt, RootCauseText, system=...)` with only the evidence packet (redacted snippets, edges, anomaly summaries). Keep the deterministic explanation if the LLM is off/fails. Only the top root cause of the top 3 incidents (≤ 3 calls per run). The node wrapper already runs you under `llm_agent("oracle")`, so `GEMINI_API_KEY_ORACLE` applies.
-- **OpenStack scenario** (the cross-service story): run `python -m logpulse.agents.oracle.agent --dataset openstack --source full`; confirm one incident shows `nova-api → nova-compute` request-trace edges with the failed instance ids from `incidents.parquet`, and the root cause is the service with the earliest abnormal event. Write the one-sentence story for the pitch in `notebooks/p3_openstack_trace.ipynb`.
+- **OpenStack scenario** (the cross-service story): run `python -m logpulse.agents.oracle.agent --dataset openstack --source full`; confirm one incident shows `nova-api → nova-compute` request-trace edges with the failed instance ids from `incidents.parquet`, and the root cause is the service with the earliest abnormal event. Write the one-sentence story for the pitch in `notebooks/openstack_trace.ipynb`.
 - Recompute on P2's D5 (`predict_failures` v1) so incident timelines include predictions.
 
 ---

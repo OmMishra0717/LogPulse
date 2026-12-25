@@ -27,7 +27,7 @@ KEYS = {"health": {"component", "status", "risk_score", "risk_level", "summary"}
         "evidence_graphs": {"nodes", "edges"}}
 IPV4 = re.compile(r"(?<![\d.])(?:\d{1,3}\.){3}\d{1,3}(?![\d.])")
 
-pytestmark = pytest.mark.skipif(not SCOPES, reason="no demo fixtures (run scripts/p1_make_demo_data.py)")
+pytestmark = pytest.mark.skipif(not SCOPES, reason="no demo fixtures (run scripts/make_demo_data.py)")
 
 
 @pytest.mark.parametrize("scope", SCOPES, ids=lambda p: f"{p.parent.name}/{p.name}")
